@@ -13,13 +13,6 @@
     "hira":"おおつ",
     "roma":"ootsu"
   },
-  "004":{
-    "code":"004",
-    "name":"介良",
-    "kana":"ケラ",
-    "hira":"けら",
-    "roma":"kera"
-  },
   "007":{
     "code":"007",
     "name":"高須",
@@ -41,40 +34,12 @@
     "hira":"はだ",
     "roma":"hada"
   },
-  "015":{
-    "code":"015",
-    "name":"初月",
-    "kana":"ミカヅキ",
-    "hira":"みかづき",
-    "roma":"mikaduki"
-  },
-  "017":{
-    "code":"017",
-    "name":"中央",
-    "kana":"チユウオウ",
-    "hira":"ちゆうおう",
-    "roma":"chiyuuou"
-  },
   "018":{
     "code":"018",
     "name":"潮江",
     "kana":"ウシオエ",
     "hira":"うしおえ",
     "roma":"ushioe"
-  },
-  "021":{
-    "code":"021",
-    "name":"三里",
-    "kana":"ミサト",
-    "hira":"みさと",
-    "roma":"misato"
-  },
-  "023":{
-    "code":"023",
-    "name":"長浜",
-    "kana":"ナガハマ",
-    "hira":"ながはま",
-    "roma":"nagahama"
   },
   "024":{
     "code":"024",

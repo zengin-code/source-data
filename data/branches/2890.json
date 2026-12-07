@@ -62,20 +62,6 @@
     "hira":"たにやま",
     "roma":"taniyama"
   },
-  "017":{
-    "code":"017",
-    "name":"真砂",
-    "kana":"マサゴ",
-    "hira":"まさご",
-    "roma":"masago"
-  },
-  "018":{
-    "code":"018",
-    "name":"東谷山",
-    "kana":"ヒガシタニヤマ",
-    "hira":"ひがしたにやま",
-    "roma":"higashitaniyama"
-  },
   "019":{
     "code":"019",
     "name":"枕崎",
@@ -118,13 +104,6 @@
     "hira":"いわがわ",
     "roma":"iwagawa"
   },
-  "030":{
-    "code":"030",
-    "name":"垂水",
-    "kana":"タルミズ",
-    "hira":"たるみず",
-    "roma":"tarumizu"
-  },
   "031":{
     "code":"031",
     "name":"鹿屋",
@@ -166,12 +145,5 @@
     "kana":"オオクチ",
     "hira":"おおくち",
     "roma":"ookuchi"
-  },
-  "040":{
-    "code":"040",
-    "name":"出水",
-    "kana":"イズミ",
-    "hira":"いずみ",
-    "roma":"izumi"
   }
 }

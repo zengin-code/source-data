@@ -13,13 +13,6 @@
     "hira":"みなと",
     "roma":"minato"
   },
-  "004":{
-    "code":"004",
-    "name":"鍛冶町出張所",
-    "kana":"カジチヨウ",
-    "hira":"かじちよう",
-    "roma":"kajichiyou"
-  },
   "005":{
     "code":"005",
     "name":"白銀",
@@ -222,13 +215,6 @@
     "kana":"ツガル",
     "hira":"つがる",
     "roma":"tsugaru"
-  },
-  "067":{
-    "code":"067",
-    "name":"金木",
-    "kana":"カナギ",
-    "hira":"かなぎ",
-    "roma":"kanagi"
   },
   "072":{
     "code":"072",

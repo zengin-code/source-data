@@ -2876,6 +2876,20 @@
     "hira":"おおいた",
     "roma":"ooita"
   },
+  "686":{
+    "code":"686",
+    "name":"そらいろ",
+    "kana":"ソライロ",
+    "hira":"そらいろ",
+    "roma":"sorairo"
+  },
+  "687":{
+    "code":"687",
+    "name":"るりいろ",
+    "kana":"ルリイロ",
+    "hira":"るりいろ",
+    "roma":"ruriiro"
+  },
   "688":{
     "code":"688",
     "name":"宮崎",
@@ -2946,6 +2960,13 @@
     "hira":"たてばやし",
     "roma":"tatebayashi"
   },
+  "704":{
+    "code":"704",
+    "name":"さわやか",
+    "kana":"サワヤカ",
+    "hira":"さわやか",
+    "roma":"sawayaka"
+  },
   "705":{
     "code":"705",
     "name":"宇都宮",
@@ -3001,6 +3022,20 @@
     "kana":"フクシマ",
     "hira":"ふくしま",
     "roma":"fukushima"
+  },
+  "716":{
+    "code":"716",
+    "name":"きよらか",
+    "kana":"キヨラカ",
+    "hira":"きよらか",
+    "roma":"kiyoraka"
+  },
+  "718":{
+    "code":"718",
+    "name":"うららか",
+    "kana":"ウララカ",
+    "hira":"うららか",
+    "roma":"uraraka"
   },
   "720":{
     "code":"720",
@@ -3071,6 +3106,13 @@
     "kana":"モリオカ",
     "hira":"もりおか",
     "roma":"morioka"
+  },
+  "734":{
+    "code":"734",
+    "name":"めぶく",
+    "kana":"メブク",
+    "hira":"めぶく",
+    "roma":"mebuku"
   },
   "735":{
     "code":"735",
@@ -3344,6 +3386,13 @@
     "kana":"ダイジユウイチシユウチユウ",
     "hira":"だいじゆういちしゆうちゆう",
     "roma":"daijiyuuichishiyuuchiyuu"
+  },
+  "837":{
+    "code":"837",
+    "name":"さくらさく",
+    "kana":"サクラサク",
+    "hira":"さくらさく",
+    "roma":"sakurasaku"
   },
   "838":{
     "code":"838",

@@ -6,33 +6,12 @@
     "hira":"さのみなみ",
     "roma":"sanominami"
   },
-  "004":{
-    "code":"004",
-    "name":"犬伏",
-    "kana":"イヌブシ",
-    "hira":"いぬぶし",
-    "roma":"inubushi"
-  },
   "005":{
     "code":"005",
     "name":"佐野中央",
     "kana":"サノチユウオウ",
     "hira":"さのちゆうおう",
     "roma":"sanochiyuuou"
-  },
-  "006":{
-    "code":"006",
-    "name":"旗川",
-    "kana":"ハタガワ",
-    "hira":"はたがわ",
-    "roma":"hatagawa"
-  },
-  "007":{
-    "code":"007",
-    "name":"赤見",
-    "kana":"アカミ",
-    "hira":"あかみ",
-    "roma":"akami"
   },
   "011":{
     "code":"011",

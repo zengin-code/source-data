@@ -111,6 +111,13 @@
     "hira":"ゆ－あい",
     "roma":"yu-ai"
   },
+  "0047":{
+    "code":"0047",
+    "name":"三菱ＵＦＪエムット",
+    "kana":"ミツビシＵＦＪエムツト",
+    "hira":"みつびしＵＦＪえむつと",
+    "roma":"mitsubishiufjemutsuto"
+  },
   "0116":{
     "code":"0116",
     "name":"北海道",
@@ -6172,13 +6179,6 @@
     "kana":"アツギシノウキヨウ",
     "hira":"あつぎしのうきよう",
     "roma":"atsugishinoukiyou"
-  },
-  "5153":{
-    "code":"5153",
-    "name":"県央愛川農協",
-    "kana":"ケンオウアイカワノウキヨウ",
-    "hira":"けんおうあいかわのうきよう",
-    "roma":"kenouaikawanoukiyou"
   },
   "5159":{
     "code":"5159",

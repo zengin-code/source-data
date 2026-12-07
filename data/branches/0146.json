@@ -747,5 +747,19 @@
     "kana":"チヤネルトウカツ",
     "hira":"ちやねるとうかつ",
     "roma":"chiyanerutoukatsu"
+  },
+  "650":{
+    "code":"650",
+    "name":"ＰＬＵＳ統括",
+    "kana":"プラストウカツ",
+    "hira":"ぷらすとうかつ",
+    "roma":"purasutoukatsu"
+  },
+  "651":{
+    "code":"651",
+    "name":"プラス",
+    "kana":"プラス",
+    "hira":"ぷらす",
+    "roma":"purasu"
   }
 }
